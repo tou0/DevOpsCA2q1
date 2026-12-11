@@ -1,0 +1,30 @@
+  396  cd Prism/
+  397  cd Downloads/Digital_Transformation/
+  398  cd Downloads/Digital_Transformation/
+  399  ctf
+  400  cd Prism/
+  401  agy
+  402  cd Downloads/DevOps/
+  403  fastfetch 
+  404  cd Downloads/DevOps/
+  405  agy 
+  406  cd Downloads/
+  407  git clone git@github.com:pearse1104/devopsCA2q1.git
+  408  git clone git@github.com:tou0/DevOpsCA2q1.git
+  409  cd devopsCA2q1/
+  410  ..
+  411  cp devopsCA2q1/* DevOpsCA2q1/
+  412  cd DevOpsCA2q1/
+  413  git pull
+  414  ls -A
+  415  cat cicd.yml 
+  416  nano index.html 
+  417  git add .
+  418  git commit -m ""
+  419  git commit -m "update"
+  420  git push
+  421  clear
+  422  ls
+  423  whoami > Me.txt 
+  424  history
+  425  history | tail -n 30 > history.txt
