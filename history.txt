@@ -1,30 +1,50 @@
-  396  cd Prism/
-  397  cd Downloads/Digital_Transformation/
-  398  cd Downloads/Digital_Transformation/
-  399  ctf
-  400  cd Prism/
-  401  agy
-  402  cd Downloads/DevOps/
-  403  fastfetch 
-  404  cd Downloads/DevOps/
-  405  agy 
-  406  cd Downloads/
-  407  git clone git@github.com:pearse1104/devopsCA2q1.git
-  408  git clone git@github.com:tou0/DevOpsCA2q1.git
-  409  cd devopsCA2q1/
-  410  ..
-  411  cp devopsCA2q1/* DevOpsCA2q1/
-  412  cd DevOpsCA2q1/
-  413  git pull
-  414  ls -A
-  415  cat cicd.yml 
-  416  nano index.html 
-  417  git add .
-  418  git commit -m ""
-  419  git commit -m "update"
-  420  git push
-  421  clear
-  422  ls
-  423  whoami > Me.txt 
-  424  history
-  425  history | tail -n 30 > history.txt
+  393  git commit -m ""
+  394  git commit -m "update"
+  395  whoami > Me.txt 
+  396  history | tail -n 30 > history.txt
+  397  cat history.txt 
+  398  git commit -m "Added two files"
+  399  rm -rf devopsCA2q1/
+  400  git clone git@github.com:pearse1104/devopsCA2q2.git
+  401  cd devopsCA2q2/
+  402  git clone git@github.com:tou0/DevOpsCA2q2.git
+  403  cp ../devopsCA2q2/* ./
+  404  cat ../DevOpsCA2q1/cicd.yml 
+  405  git commit -m "copy files"
+  406  nano bash-ci.yml 
+  407  cat bash-ci.yml 
+  408  git commit -m "CI update"
+  409  ls -a
+  410  mkdir .github
+  411  mkdir .github/workflows
+  412  mv bash-ci.yml .github/workflows/
+  413  mv ../DevOpsCA2q1/cicd.yml ../DevOpsCA2q1/.github/workflows/
+  414  git commit -m "moved"
+  415  cd DevOpsCA2q1/
+  416  git commit -m "update" 
+  417  cd .github/workflows/
+  418  rm blank.yml 
+  419  git add . 
+  420  git commit -m "removed useless file" 
+  421  ..
+  422  cd DevOpsCA2q2/
+  423  ms
+  424  cd ../DevOpsCA2q1/
+  425  y
+  426  cd Downloads/DevOpsCA2q1/
+  427  git status
+  428  git commit -m "error fix"
+  429  git pull
+  430  git commit -m "hm"
+  431  cat ../DevOps/cheatsheet_CA2.html | grep github-pages
+  432  nano hh
+  433  nano .github/workflows/cicd.yml 
+  434  ls
+  435  nano index.html 
+  436  git add .
+  437  git commit -m "rerun job"
+  438  git poush
+  439  git push
+  440  clear
+  441  history
+  442  history | tail -n 50 > history.txt 
